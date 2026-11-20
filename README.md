@@ -11,6 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: zotero-plugin-dev/setup-zotero@v1
+        id: zotero
         with:
           channel: release
       - run: echo "Zotero at ${{ steps.zotero.outputs.zotero-bin-path }}"
