@@ -34,7 +34,7 @@ describe("resolveChannel", () => {
   });
 
   it("uses the default channel when neither input is given", () => {
-    expect(DEFAULT_CHANNEL).toBe("release");
-    expect(resolveChannel("")).toBe("release");
+    expect(DEFAULT_CHANNEL).toBe("beta");
+    expect(resolveChannel("")).toBe("beta");
   });
 });
