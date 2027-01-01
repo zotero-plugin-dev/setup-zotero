@@ -1,6 +1,6 @@
 import type { Channel } from "./constants";
 
-export const DEFAULT_CHANNEL: Channel = "release";
+export const DEFAULT_CHANNEL: Channel = "beta";
 
 /**
  * Infers the download channel from a Zotero version string.

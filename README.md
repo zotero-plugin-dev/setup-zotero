@@ -13,18 +13,18 @@ jobs:
       - uses: zotero-plugin-dev/setup-zotero@v1
         id: zotero
         with:
-          channel: release
+          channel: beta
       - run: echo "Zotero at ${{ steps.zotero.outputs.zotero-bin-path }}"
 ```
 
 ## Inputs
 
-| Name             | Description                                                                                                    | Required | Default   |
-| ---------------- | -------------------------------------------------------------------------------------------------------------- | -------- | --------- |
-| `zotero-version` | Zotero version (e.g. `7.0.0`, `7.1-beta.39+0acfcd3f9`). Omit for latest.                                       | No       | —         |
-| `channel`        | Release channel: `release`, `beta`, or `dev`                                                                   | No       | `release` |
-| `architecture`   | Target platform. Auto-detected if omitted. One of: `mac`, `win-x64`, `win-arm64`, `linux-x86_64`, `linux-i686` | No       | —         |
-| `cache`          | Use GitHub Actions cache                                                                                       | No       | `true`    |
+| Name             | Description                                                                                                    | Required | Default |
+| ---------------- | -------------------------------------------------------------------------------------------------------------- | -------- | ------- |
+| `zotero-version` | Zotero version (e.g. `7.0.0`, `7.1-beta.39+0acfcd3f9`). Omit for latest.                                       | No       | —       |
+| `channel`        | Release channel: `release`, `beta`, or `dev`                                                                   | No       | `beta`  |
+| `architecture`   | Target platform. Auto-detected if omitted. One of: `mac`, `win-x64`, `win-arm64`, `linux-x86_64`, `linux-i686` | No       | —       |
+| `cache`          | Use GitHub Actions cache                                                                                       | No       | `true`  |
 
 ## Outputs
 
