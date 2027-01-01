@@ -6,6 +6,7 @@ import { fetchLatestVersion } from "./manifest";
 import { computeCacheKey, restoreCache, saveCache } from "./cache";
 import { installZotero } from "./install";
 import { setupHeadless } from "./headless";
+import { resolveChannel } from "./channel";
 
 async function run(): Promise<void> {
   if (core.getState("is_post") === "true") {
@@ -17,7 +18,7 @@ async function run(): Promise<void> {
 
 async function runMain(): Promise<void> {
   const versionInput = core.getInput("zotero-version");
-  const channel = core.getInput("channel") || "release";
+  const channel = resolveChannel(core.getInput("channel"), versionInput || undefined);
   const archInput = core.getInput("architecture");
   const useCache = core.getInput("cache") !== "false";
 

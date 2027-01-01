@@ -9,9 +9,11 @@ inputs:
       Omit to use the latest version for the selected channel.
     required: false
   channel:
-    description: "Release channel: release, beta, or dev"
+    description: |
+      Release channel: release, beta, or dev.
+      Defaults to release. When zotero-version is set and channel is omitted,
+      the channel is inferred from the version suffix (e.g. -beta, -dev).
     required: false
-    default: "release"
   architecture:
     description: |
       Target platform/architecture.
